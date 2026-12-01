@@ -800,3 +800,27 @@ Third, selecting the longest ORF does not guarantee that it is the correct biolo
 Another limitation is that the phylogenetic analysis was based on a single protein, RpoB. Although this protein is useful for studying bacterial relationships, a tree based on one gene may not fully represent the evolutionary history of the whole organism. Some closely related bacterial species may also be difficult to distinguish using this protein alone.
 
 If more time were available, I would compare the results using different distance models and clustering methods. I would also include additional conserved genes or use a multi-gene phylogenetic approach to improve the reliability of bacterial identification. Finally, more reference sequences from closely related bacterial species could be included to provide better taxonomic resolution.
+### 8.List of Prompts
+
+The following are examples of prompts used during the assignment.
+
+**1. Project planning**
+
+- "Help me plan this bioinformatics assignment. How many days should I spend on it, how many hours should I work each day, and what should I do each day?"
+- "What topics should I read more about to understand the methods used in this assignment? Can you also suggest some relevant research papers?"
+
+**2. Coding support**
+
+- "I got this error when running my R/Python code. Can you explain what it means, why it happened and how I can fix it?"
+- "Can you explain this code line by line? I want to understand what each function does and why it is needed in my analysis."
+- "Can you explain how this R/Python function works and what its output means?"
+
+**3. English writing**
+
+- "Can you check the spelling and grammar of this paragraph? Please keep my original meaning and writing style."
+- "Is there a better English word or expression for this sentence? I want it to sound natural but still be suitable for a scientific report."
+
+**4. GitHub organisation**
+
+- "How should I organise my GitHub repository for this bioinformatics project? I have Bash, R and Python scripts, FASTA files, figures and tables."
+- "Can you help me organise the README so that someone reading my GitHub repository can understand what I did and follow the steps of my analysis?"
