@@ -10,12 +10,10 @@ All of this code is for mystery meat exercise in BIOLM0052_2026_TB-1
 │   ├── raw/                
 │   └── processed/         
 ├── all script                   
-│   ├── 01_clean_data.py
-│   ├── 02_analysis.py
-│   └── 03_visualize.py
-└── outputs/
-    ├── figures/
-    └── tables/
+│   ├── 01
+│   ├── 02
+│   └── 03
+
 ```
 
 ## 2. Software Dependencies
