@@ -7,9 +7,11 @@ All of this code is for mystery meat exercise in BIOLM0052_2026_TB-1
 .
 ├── README.md       
 ├── all script                   
-    ├── 01
-    ├── 02
-    └── 03
+|    ├── 01
+|    ├── 02
+|    └── 03
+├──  another file that have been done in this pipeline  
+
 
 ```
 
